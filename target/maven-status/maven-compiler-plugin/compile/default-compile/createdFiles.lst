@@ -1,0 +1,9 @@
+com\mycompany\problemadetransporte\Classes\CycleFinder.class
+com\mycompany\problemadetransporte\Classes\TransportProblem.class
+com\mycompany\problemadetransporte\Classes\TransportSolution.class
+com\mycompany\problemadetransporte\Classes\CycleFinder$Cycle.class
+com\mycompany\problemadetransporte\Classes\TransportSolver.class
+com\mycompany\problemadetransporte\Classes\MatrixPrinter.class
+com\mycompany\problemadetransporte\Classes\OptimalityTest.class
+com\mycompany\problemadetransporte\Classes\BasicSolution.class
+com\mycompany\problemadetransporte\Main.class
